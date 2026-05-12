@@ -190,7 +190,7 @@ BEGIN
 
     UPDATE posts 
     SET like_count = GREATEST(like_count - 1, 0)
-    WHERE post_id = NEW.post_id;
+    WHERE post_id = OLD.post_id;
 
 END //
 DELIMITER ;	
